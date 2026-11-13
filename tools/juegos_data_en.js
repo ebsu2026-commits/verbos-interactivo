@@ -9,6 +9,7 @@ module.exports = {
   vocabGroup: VOCAB_GROUP,
   // [target word, Spanish meaning]
   vocab: [
+    { title: "Frecuencia", group: "Adverbios de Frecuencia", items: [["always", "siempre"], ["usually", "normalmente"], ["often", "a menudo"], ["sometimes", "a veces"], ["rarely", "casi nunca"], ["never", "nunca"]] },
     { title: "Ocupaciones", items: [["teacher", "profesor/a"], ["doctor", "doctor/a"], ["engineer", "ingeniero/a"], ["nurse", "enfermero/a"], ["lawyer", "abogado/a"], ["architect", "arquitecto/a"], ["mechanic", "mecánico/a"], ["farmer", "agricultor/a"]] },
     { title: "Familia", items: [["mother", "madre"], ["father", "padre"], ["brother", "hermano"], ["sister", "hermana"], ["grandmother", "abuela"], ["grandfather", "abuelo"], ["aunt", "tía"], ["uncle", "tío"], ["cousin", "primo/a"]] },
     { title: "Nacionalidades", items: [["Dominican", "dominicano/a"], ["Haitian", "haitiano/a"], ["American", "estadounidense"], ["Spanish", "español/a"], ["French", "francés/a"], ["Italian", "italiano/a"], ["Brazilian", "brasileño/a"], ["Mexican", "mexicano/a"]] },
@@ -18,6 +19,7 @@ module.exports = {
   ],
   // matching sets for the memory game: [A, B]
   pairSets: [
+    { group: "Adverbios de Frecuencia", title: "Adverbio → porcentaje", pairs: [["always", "100 %"], ["usually", "90 %"], ["often", "70 %"], ["sometimes", "50 %"], ["rarely", "10 %"], ["never", "0 %"]] },
     { group: "Pronombres y Posesivos", title: "Sujeto → objeto", pairs: [["I", "me"], ["he", "him"], ["she", "her"], ["we", "us"], ["they", "them"]] },
     { group: "Pronombres y Posesivos", title: "Sujeto → posesivo", pairs: [["I", "my"], ["you", "your"], ["he", "his"], ["she", "her"], ["we", "our"], ["they", "their"]] },
     { group: "Verbos Modales", title: "Modal → para qué sirve", pairs: [["can", "habilidad"], ["must", "obligación"], ["should", "consejo"], ["may", "permiso formal"], ["would", "cortesía"], ["mustn't", "prohibido"]] },
@@ -59,6 +61,9 @@ module.exports = {
   ],
   // speaking challenges for the wheel
   prompts: [
+    { group: "Adverbios de Frecuencia", p: "Say three things you always do and two things you never do." },
+    { group: "Adverbios de Frecuencia", p: "Ask a classmate: How often do you study English?" },
+    { group: "Adverbios de Frecuencia", p: "Say what you do every day, once a week and once a month." },
     { group: "Verbos Modales", p: "Say a sentence with CAN." },
     { group: "Verbos Modales", p: "Say a sentence with MUST." },
     { group: "Verbos Modales", p: "Give advice to a friend using SHOULD." },
@@ -77,6 +82,8 @@ module.exports = {
   ],
   // extra sentences for "Ordena la oración" (by topic slug); audio is generated for them
   sentences: {
+    "adverbs-of-frequency": ["My sister always studies at night.", "We never eat breakfast at school.", "He is usually late on Mondays."],
+    "how-often": ["How often do you study English?", "I go to the beach twice a month.", "She plays soccer on Saturdays."],
     "presente-simple": ["My sister studies English every night.", "The boys play soccer on Saturdays.", "Our teacher drinks coffee in the morning."],
     "presente-simple-negativo": ["My father doesn't work on Sundays.", "We don't eat meat on Fridays."],
     "presente-simple-preguntas": ["Does your mother cook dinner?", "Do the students have homework?"],

@@ -5,6 +5,7 @@ const VOCAB_GROUP = "Vocabulaire : Identification Personnelle";
 module.exports = {
   vocabGroup: VOCAB_GROUP,
   vocab: [
+    { title: "Fréquence", group: "Adverbes de Fréquence", items: [["toujours", "siempre"], ["d'habitude", "normalmente"], ["souvent", "a menudo"], ["parfois", "a veces"], ["rarement", "rara vez"], ["jamais", "nunca"]] },
     { title: "Professions", items: [["professeur", "profesor/a"], ["médecin", "doctor/a"], ["ingénieur", "ingeniero/a"], ["infirmier", "enfermero/a"], ["avocat", "abogado/a"], ["architecte", "arquitecto/a"], ["mécanicien", "mecánico/a"], ["agriculteur", "agricultor/a"]] },
     { title: "Famille", items: [["la mère", "madre"], ["le père", "padre"], ["le frère", "hermano"], ["la sœur", "hermana"], ["la grand-mère", "abuela"], ["le grand-père", "abuelo"], ["la tante", "tía"], ["l'oncle", "tío"], ["le cousin", "primo"]] },
     { title: "Nationalités", items: [["dominicain", "dominicano"], ["haïtien", "haitiano"], ["français", "francés"], ["espagnol", "español"], ["italien", "italiano"], ["brésilien", "brasileño"], ["américain", "estadounidense"], ["mexicain", "mexicano"]] },
@@ -12,6 +13,7 @@ module.exports = {
     { title: "Nombres", items: [["un", "uno"], ["cinq", "cinco"], ["dix", "diez"], ["douze", "doce"], ["quinze", "quince"], ["vingt", "veinte"], ["trente", "treinta"]] },
   ],
   pairSets: [
+    { group: "Adverbes de Fréquence", title: "Adverbe → pourcentage", pairs: [["toujours", "100 %"], ["d'habitude", "90 %"], ["souvent", "70 %"], ["parfois", "50 %"], ["rarement", "10 %"], ["jamais", "0 %"]] },
     { group: "Verbes Modaux", title: "Modal → significado", pairs: [["pouvoir", "poder"], ["vouloir", "querer"], ["devoir", "deber"], ["savoir", "saber"]] },
     { group: "Pronoms et Possessifs", title: "Sujet → possessif", pairs: [["je", "mon / ma"], ["tu", "ton / ta"], ["il / elle", "son / sa"], ["nous", "notre"], ["vous", "votre"], ["ils / elles", "leur"]] },
     { group: "Pronoms et Possessifs", title: "Sujet → pronom tonique", pairs: [["je", "moi"], ["tu", "toi"], ["il", "lui"], ["ils", "eux"]] },
@@ -49,6 +51,9 @@ module.exports = {
     { group: "Temps Simples", w: "IRAI", c: "Futur de aller, je: demain, j'___ au parc." },
   ],
   prompts: [
+    { group: "Adverbes de Fréquence", p: "Dis trois choses que tu fais toujours et deux choses que tu ne fais jamais." },
+    { group: "Adverbes de Fréquence", p: "Demande à un camarade : Combien de fois par semaine as-tu français ?" },
+    { group: "Adverbes de Fréquence", p: "Dis ce que tu fais tous les jours et une fois par semaine." },
     { group: "Verbes Modaux", p: "Dis une phrase avec POUVOIR." },
     { group: "Verbes Modaux", p: "Dis ce que tu ne peux pas faire en classe." },
     { group: "Verbes Modaux", p: "Dis ce que tu dois faire à la maison." },
@@ -64,6 +69,8 @@ module.exports = {
   ],
   // extra sentences for "Ordena la oración" (by topic slug); audio is generated for them
   sentences: {
+    "fr-adverbes-frequence": ["Je me lève toujours à sept heures.", "Nous ne mangeons jamais de viande.", "Il joue souvent au foot."],
+    "fr-combien-de-fois": ["Nous avons français une fois par semaine.", "Elle lit tous les jours.", "Ils jouent au foot le samedi."],
     "fr-present": ["Nous sommes très contents.", "Vous faites vos devoirs."],
     "fr-present-negatif": ["Je ne suis pas fatigué.", "Ils ne vont pas au parc."],
     "fr-present-questions": ["Est-ce que tu as un chat ?", "Est-ce que vous allez à l'école ?"],

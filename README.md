@@ -9,6 +9,7 @@ Recurso didáctico para la enseñanza de inglés y francés en el Centro Educati
 - **Tiempos Continuos:** Presente Continuo, Pasado Continuo, Futuro con `going to`.
 - **Verbos Modales:** Modal Verbs (afirmativo, negativo, preguntas).
 - **Pronombres y Posesivos:** Possessive Adjectives, Object Pronouns (incluye el uso corto "Me too!").
+- **Adverbios de Frecuencia:** Adverbs of Frequency (always… never) y How Often? (every day, once a week…). En francés: Adverbes de Fréquence (toujours… ne… jamais) y Combien de fois ? Con vocabulario, parejas, retos y oraciones para los juegos.
 
 **Francés** (`fr-index.html`)
 - **Temps Simples:** Présent, Passé Composé y Futur Simple (con Négatif y Questions en presente y passé composé).
@@ -31,7 +32,7 @@ Es un sitio 100% estático (HTML + CSS en línea, sin dependencias): cada págin
 Las páginas se generan con los scripts de `tools/` — no se edita el HTML a mano, para no perder la sincronía entre páginas. **Comando principal:** `node tools/build_juegos.js` (regenera todo: inglés, francés y juegos).
 
 - `tools/build_verbos_site.js` — inglés (tiempos verbales + motor visual compartido).
-- `tools/verbos_extra_en.js` / `tools/verbos_extra_fr.js` — temas de gramática nuevos (modales, posesivos, pronombres). Para agregar un tema, se añade un bloque aquí.
+- `tools/verbos_extra_en.js` / `tools/verbos_extra_fr.js` — temas de gramática nuevos (modales, posesivos, pronombres, adverbios de frecuencia). Para agregar un tema, se añade un bloque aquí.
 - `tools/build_verbos_fr.js` — francés.
 - `tools/build_juegos.js` — genera `juegos/data.js`, `juegos.html` y las páginas de cada juego. Arma automáticamente las preguntas de conjugación (nivel 1) a partir de las tablas de cada tema y reúne las de práctica (nivel 2).
 - `tools/juegos_q_en.js` / `tools/juegos_q_fr.js` — preguntas escritas a mano por tema y nivel (formato `[oración con ___, correcta, error1, error2]`; con quinto elemento `"choose"` son de "elegir la oración correcta").

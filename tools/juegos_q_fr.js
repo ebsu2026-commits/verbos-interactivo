@@ -182,6 +182,44 @@ module.exports = {
     ],
   },
 
+  // ------------------------------------------------------ adverbes de fréquence
+  "fr-adverbes-frequence": {
+    1: [
+      ["100 % du temps : ___", "toujours", "jamais", "parfois"],
+      ["0 % du temps : ___", "jamais", "toujours", "souvent"],
+      ["50 % du temps : ___", "parfois", "toujours", "jamais"],
+      ["Presque jamais (10 %) : ___", "rarement", "souvent", "toujours"],
+    ],
+    2: [
+      ["Ma mère cuisine ___ le soir. (tous les jours)", "toujours", "jamais", "rarement"],
+      ["Nous allons ___ à la plage. (une fois par an)", "rarement", "toujours", "souvent"],
+      ["Il ne boit ___ de café. (0 %)", "jamais", "toujours", "souvent"],
+      ["Ils jouent ___ au foot le vendredi. (70 %)", "souvent", "jamais", "rarement"],
+    ],
+    3: [
+      ["Elle ne sort ___ le soir. (0 %)", "jamais", "toujours", "souvent"],
+      [C, "Je mange toujours à midi.", "Je toujours mange à midi.", "Je mange à midi toujours le.", "choose"],
+      [C, "Nous ne mangeons jamais de viande.", "Nous mangeons jamais de viande.", "Nous ne mangeons jamais pas de viande.", "choose"],
+      [C, "D'habitude, je me lève à sept heures.", "D'habitude je lève me à sept heures.", "Je me lève d'habitude à heures sept.", "choose"],
+    ],
+  },
+  "fr-combien-de-fois": {
+    1: [
+      ["Tous les jours = ___", "todos los días", "una vez al día", "los lunes"],
+      ["Deux fois par semaine = ___", "dos veces por semana", "dos semanas", "cada dos días"],
+    ],
+    2: [
+      ["___ de fois par semaine as-tu français ?", "Combien", "Quel", "Quand"],
+      ["Je nage ___ fois par semaine. (1 vez)", "une", "un", "première"],
+      ["Elle nous visite deux fois ___ mois.", "par", "pour", "en"],
+    ],
+    3: [
+      ["Nous jouons ___ lundi. (los lunes)", "le", "ce", "au"],
+      [C, "Je lis tous les jours.", "Je lis tout les jours.", "Je lis tous les jour.", "choose"],
+      [C, "Elle étudie une fois par semaine.", "Elle étudie une fois pour semaine.", "Elle étudie un fois par semaine.", "choose"],
+    ],
+  },
+
   // -------------------------------------------------------------- vocabulary
   "vocab:Professions": {
     3: [

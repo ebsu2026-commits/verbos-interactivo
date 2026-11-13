@@ -201,6 +201,44 @@ module.exports = {
     ],
   },
 
+  // -------------------------------------------------------- adverbs of frequency
+  "adverbs-of-frequency": {
+    1: [
+      ["100 % of the time: ___", "always", "never", "sometimes"],
+      ["0 % of the time: ___", "never", "always", "often"],
+      ["50 % of the time: ___", "sometimes", "always", "never"],
+      ["Almost never (10 %): ___", "rarely", "usually", "always"],
+    ],
+    2: [
+      ["My mother ___ cooks dinner. (every day)", "always", "never", "rarely"],
+      ["We ___ go to the beach. (once a year)", "rarely", "always", "usually"],
+      ["Ana is ___ late. (0 %)", "never", "ever", "no"],
+      ["They ___ play soccer on Fridays. (70 %)", "often", "never", "rarely"],
+    ],
+    3: [
+      ["He ___ is late for class. (0 %)", "never", "doesn't never", "not never"],
+      [C, "She always studies at night.", "She studies always at night.", "Always she studies at night.", "choose"],
+      [C, "He is usually happy.", "He usually is happy.", "He is happy usually the.", "choose"],
+      [C, "We never eat meat.", "We don't never eat meat.", "We never eats meat.", "choose"],
+    ],
+  },
+  "how-often": {
+    1: [
+      ["Every day = ___", "todos los días", "una vez al día", "los lunes"],
+      ["Twice a week = ___", "dos veces por semana", "dos semanas", "cada dos días"],
+    ],
+    2: [
+      ["___ often do you study English?", "How", "What", "When"],
+      ["I swim ___ a week. (1 time)", "once", "one", "first"],
+      ["She visits us ___ a month. (2 times)", "twice", "two", "second"],
+    ],
+    3: [
+      ["We play soccer ___ Saturdays.", "on", "in", "at"],
+      [C, "How often does she study?", "How often she studies?", "How often does she studies?", "choose"],
+      [C, "I go to the beach every weekend.", "I go to the beach every weekends.", "I go to the beach each the weekend.", "choose"],
+    ],
+  },
+
   // -------------------------------------------------------------- vocabulary
   "vocab:Ocupaciones": {
     3: [
