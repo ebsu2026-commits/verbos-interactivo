@@ -671,6 +671,8 @@ TENSES.push(...require("./verbos_extra_en.js"));
 function siteNav(current) {
   const sites = [
     { key: "inicio", href: "https://mieducacion.es", label: "🏠 Inicio" },
+    { key: "practica", href: "https://mieducacion.es/practica/", label: "🧩 Practica" },
+    { key: "actividades", href: "https://mieducacion.es/actividades/", label: "📝 Actividades" },
     { key: "libros", href: "https://libros.mieducacion.es", label: "📖 Libros" },
     { key: "cuadernos", href: "https://cuadernos.mieducacion.es", label: "📓 Cuadernos" },
     { key: "verbos", href: "https://verbos.mieducacion.es", label: "🔤 Verbos" },
